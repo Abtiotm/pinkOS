@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: pinkos
+  threads:
+    virtual:
+      enabled: true
+server:
+  port: ${PINKOS_PORT:8080}
+pinkos:
+  workspace: ${PINKOS_WORKSPACE:.PinkOS}
+  provider:
+    api-key: ${PINKOS_PROVIDER_API_KEY:}

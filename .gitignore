@@ -1,0 +1,8 @@
+**/target/
+website/.vitepress/
+.idea/
+*.iml
+.DS_Store
+.PinkOS/
+*.db
+*.log

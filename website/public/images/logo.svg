@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">PinkOS logo</title>
+  <desc id="desc">PinkOS wordmark in black and pink</desc>
+  <rect width="720" height="180" rx="28" fill="#050505"/>
+  <text x="360" y="121" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="104" font-weight="900" letter-spacing="-7">
+    <tspan fill="#ff3b91">Pink</tspan><tspan fill="#ffffff">OS</tspan>
+  </text>
+</svg>
